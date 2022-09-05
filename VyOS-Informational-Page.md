@@ -21,9 +21,9 @@ In order to get the dns forwarding to work properly, run the following commands 
 
 configure
 
-set service dns forwarding listen-address 172.16.50.2 // The WAN
+set service dns forwarding listen-address 172.16.50.2 // The WAN (Where we forward from)
 
-set service dns forwarding allow-from 172.16.50.0/29 // The DMZ network
+set service dns forwarding allow-from 172.16.50.0/29 // The DMZ network (Where we forward to)
 
 set service dns forwarding system 
 
