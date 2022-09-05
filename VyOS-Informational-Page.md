@@ -20,10 +20,15 @@ On fw01-zach, I had to add a new rule to bridge the gap between the DMZ and the 
 In order to get the dns forwarding to work properly, run the following commands in the fw01
 
 configure
+
 set service dns forwarding listen-address 172.16.50.2 // The WAN
+
 set service dns forwarding allow-from 172.16.50.0/29 // The DMZ network
+
 set service dns forwarding system 
+
 commit
+
 save
 
 
