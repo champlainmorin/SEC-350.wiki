@@ -1,5 +1,7 @@
 VyOS Information:
 
+"show interfaces" command in configure mode and normal are different, but both show similar information regarding the interfaces.
+
 Setting up this box was pretty simple, just follow a few commands for each interface after typing in the “configure” command, like so:
 “set interfaces ethernet eth[INSERT ETH NUM HERE] address [IPADDRESS]/[MASK]” for setting up the interface’s IP address.
 “set interfaces ethernet eth[INSERT ETH NUM HERE] description [INTERFACE NETWORK NAME HERE]” to add a description containing the name of the network the interface is connecting to.
